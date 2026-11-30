@@ -1,0 +1,81 @@
+button {
+    background-color: purple;
+    color: white;
+    transition: background 0.9s ease;
+    /*duração e efeito*/
+    border: 0cap;
+}
+
+button:hover {
+    background: blue;
+    transform: scale(1.2);
+    /* aumenta 20% */
+}
+
+@keyframes piscar {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+div {
+    animation: piscar 2s infinite;
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    text-align: center;
+    color: black;
+    border-radius: 10px;
+    /*arredonda os cantos*/
+}
+
+
+img:hover {
+    transform: rotate(360deg);
+    transition: transform 0.6s;
+}
+
+div:hover {
+    transform: translate(50px, 20px);
+    /* x, y */
+}
+
+#div1 {
+    background: linear-gradient(to right, purple, rgb(6, 225, 6));
+    height: 50px;
+    width: 100%;
+}
+
+#div2 {
+    background: radial-gradient(circle, orange, white);
+    height: 50px;
+    width: 100%
+}
+
+img {
+    opacity: 0.7;
+    border-radius: 50%;
+    /*cria imagem redonda*/
+}
+
+@keyframes infinito {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+img:hover {
+    animation: infinito 0.5s linear infinite;
+}
